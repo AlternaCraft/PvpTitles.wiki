@@ -1,7 +1,7 @@
 Welcome to the PvpTitles wiki!
 
 ### Some utils
-I've used a page from github in order to create a powerfull tool for managing the plugin releases. So, if you want to try, just enter here: https://alternacraft.github.io/PvpTitles/
+I've used the page generator from github in order to create a powerfull tool for managing the plugin releases. So, if you want to try, just enter here: https://alternacraft.github.io/PvpTitles/
 
 #### Info
 You can see the information of each release in a different way.
