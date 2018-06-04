@@ -1,6 +1,7 @@
 ###### Setting up
 
 [[Home]]
+
 [[Configuration]]
 
 Integration:
