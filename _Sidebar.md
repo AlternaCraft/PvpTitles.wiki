@@ -1,8 +1,7 @@
 ###### Setting up
 
-[[Home]]
-
-[[Configuration]]
+* [[Home]]
+* [[Configuration]]
 
 Integration:
 * [[Maven (pom.xml)]]
